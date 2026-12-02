@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f46528" />
+    <meta name="description" content="Descubra presentes, novidades e boas descobertas neste Natal com a Esttore." />
+    <title>Esttore — Especial de Natal</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Esttore, página inicial">
+        <span class="brand-mark" aria-hidden="true"><img class="brand-logo" src="./assets/esttore-logo.jpg" alt="" /></span>
+        <span class="brand-word">esttore<span>.</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#categorias">Categorias</a>
+        <a href="#produtos">Mais vendidos</a>
+        <a href="#destaque">Inspiração</a>
+      </nav>
+
+      <form class="search-form" id="search-form" role="search">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="site-search">Buscar produtos</label>
+        <input id="site-search" type="search" placeholder="O que você está procurando?" autocomplete="off" />
+        <button type="submit" aria-label="Buscar">Buscar</button>
+      </form>
+
+      <div class="header-actions">
+        <button class="icon-button favorite-shortcut" id="favorites-toggle" type="button" aria-label="Mostrar favoritos" title="Favoritos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 5.7a5.1 5.1 0 0 0-7.2 0L12 6.8l-1.1-1.1a5.1 5.1 0 0 0-7.2 7.2l1.1 1.1L12 21l7.2-7 1.1-1.1a5.1 5.1 0 0 0 0-7.2Z"></path></svg>
+          <span class="sr-only">Favoritos</span>
+        </button>
+        <span class="header-store-note"><span aria-hidden="true">✦</span> compra individual</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-star">✦</span> EDIÇÃO ESPECIAL DE NATAL</div>
+          <h1 id="hero-title">Um Natal cheio de <em>boas descobertas.</em></h1>
+          <p>Encontre presentes, novidades e detalhes especiais para celebrar do seu jeito.</p>
+          <div class="hero-buttons">
+            <a class="button button-light" href="#produtos">Explorar produtos <span aria-hidden="true">↗</span></a>
+            <a class="text-link hero-link" href="#categorias">Conhecer categorias</a>
+          </div>
+          <div class="hero-social">
+            <span class="hero-social-label">Siga a Esttore nas redes sociais</span>
+            <nav class="hero-social-buttons" aria-label="Redes sociais da Esttore">
+              <a href="https://www.tiktok.com/@esttore_oficial?lang=pt-BR" target="_blank" rel="noopener noreferrer" aria-label="TikTok da Esttore">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.2a5.4 5.4 0 0 1-3.8-1.6v7.2a5.3 5.3 0 1 1-5.3-5.3c.4 0 .8 0 1.2.1v3.2a2.2 2.2 0 1 0 1.1 2V2.4h3a5.2 5.2 0 0 0 3.8 3.6v3.1Z"/></svg><span>TikTok</span>
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61596746023110&amp;locale=pt_BR" target="_blank" rel="noopener noreferrer" aria-label="Facebook da Esttore">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.6 1.6-1.6h1.7V3.5c-.3 0-1.4-.1-2.7-.1-2.7 0-4.5 1.6-4.5 4.7v1.8H7v3.1h2.6v8z"/></svg><span>Facebook</span>
+              </a>
+              <a href="https://x.com/contactesttore" target="_blank" rel="noopener noreferrer" aria-label="X da Esttore">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 3h2.8l-6.1 7 7.2 11h-5.6l-4.4-6.6L7 21H4.2l6.5-7.5L3.8 3h5.7l4 6.1zm-1 16h1.6L8.6 4.9H6.9z"/></svg><span>X</span>
+              </a>
+              <a href="https://www.instagram.com/esttore_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Esttore">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="social-camera-dot" cx="17.5" cy="6.8" r=".8"/></svg><span>Instagram</span>
+              </a>
+            </nav>
+          </div>
+          <div class="hero-note"><span class="hero-note-avatars" aria-hidden="true"><b>e</b><b>+</b></span><span>Ideias para presentear com a alegria da Esttore.</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Produtos de Natal do catálogo Esttore">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-product hero-product-large">
+            <img id="hero-primary-image" src="./assets/arvore-natal-malibu.png" alt="Árvore de Natal Malibu decorada, com 120 cm e 250 ramos" />
+            <span class="hero-product-label"><b id="hero-primary-name">Árvore de Natal</b><small>Presenteie com a Esttore</small></span>
+          </div>
+          <div class="hero-product hero-product-small">
+            <img id="hero-secondary-image" src="https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfxbyzq3krnr58" alt="Projetor de Natal do catálogo Esttore" />
+            <span class="mini-sparkle" aria-hidden="true">✦</span>
+          </div>
+          <div class="hero-sticker"><span>✦</span><b>Guia de<br />presentes</b></div>
+          <div class="holiday-gift" aria-hidden="true"><span></span><i>✦</i></div>
+          <span class="hero-snowflake snowflake-one" aria-hidden="true">❄</span>
+          <span class="hero-snowflake snowflake-two" aria-hidden="true">✧</span>
+          <span class="snowfall snowfall-one" aria-hidden="true">✦</span>
+          <span class="snowfall snowfall-two" aria-hidden="true">❄</span>
+          <span class="snowfall snowfall-three" aria-hidden="true">✧</span>
+          <span class="snowfall snowfall-four" aria-hidden="true">✦</span>
+          <span class="hero-sun" aria-hidden="true">✳</span>
+        </div>
+        <div class="hero-bottom"><span>NATAL ESTTORE · BOAS DESCOBERTAS</span><span>ROLE PARA EXPLORAR <b aria-hidden="true">↓</b></span></div>
+      </section>
+
+      <section class="holiday-guide section-shell" aria-labelledby="holiday-guide-title">
+        <div class="holiday-guide-copy">
+          <div class="holiday-kicker"><span aria-hidden="true">✦</span> GUIA DE PRESENTES ESTTORE</div>
+          <h2 id="holiday-guide-title">Um presente para cada jeito de celebrar.</h2>
+          <p>Comece por uma ideia e encontre algo com a cara de quem você ama.</p>
+        </div>
+        <div class="holiday-guide-actions" aria-label="Ideias de presentes por categoria">
+          <button type="button" data-group="Sazonal">
+            <span class="gift-icon" aria-hidden="true">✦</span>
+            <span class="gift-button-copy"><strong>Especial de Natal</strong><small>Enfeites e presentes</small></span>
+            <span class="gift-button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" data-group="Casa, Móveis e Decoração">
+            <span class="gift-icon" aria-hidden="true">⌂</span>
+            <span class="gift-button-copy"><strong>Casa & aconchego</strong><small>Detalhes para o lar</small></span>
+            <span class="gift-button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" data-group="Beleza e Cuidado Pessoal">
+            <span class="gift-icon" aria-hidden="true">✿</span>
+            <span class="gift-button-copy"><strong>Autocuidado</strong><small>Beleza e bem-estar</small></span>
+            <span class="gift-button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" data-group="technology">
+            <span class="gift-icon" aria-hidden="true">⌁</span>
+            <span class="gift-button-copy"><strong>Tecnologia</strong><small>Novidades e eletrônicos</small></span>
+            <span class="gift-button-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Informações da loja">
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 6h11v11H3zM14 10h4l3 3v4h-7z"></path><circle cx="7.5" cy="18.5" r="2"></circle><circle cx="17.5" cy="18.5" r="2"></circle></svg>
+          </span><span><b>Entrega para todo o Brasil</b><small>Receba onde estiver</small></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-3Z"></path><path d="m8.7 12 2.2 2.2 4.6-4.7"></path></svg>
+          </span><span><b>Compra segura</b><small>Checkout protegido</small></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 10h18M7 15h4"></path></svg>
+          </span><span><b>Pagamento facilitado</b><small>Mais opções para você</small></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2"></path><path d="M4 12H3v5h4v-5H4Zm16 0h1v5h-4v-5h3ZM17 19c-1 1-2.5 1.5-5 1.5"></path></svg>
+          </span><span><b>Estamos por aqui</b><small>Atendimento ao cliente</small></span>
+        </div>
+      </section>
+
+      <section class="products-section section-shell" id="produtos">
+        <div class="section-heading product-heading">
+          <div><div class="section-kicker">CATÁLOGO ESTTORE</div><h2>Produtos para celebrar.</h2><p id="product-subtitle">Carregando o catálogo enviado…</p></div>
+          <div class="product-controls">
+            <label class="sr-only" for="category-select">Filtrar por categoria</label>
+            <select id="category-select"><option value="all">Todas as categorias</option></select>
+            <label class="sr-only" for="sort-products">Ordenar produtos</label>
+            <select id="sort-products"><option value="seasonal">Natal primeiro</option><option value="source">Ordem do catálogo</option><option value="price-low">Menor preço</option><option value="price-high">Maior preço</option><option value="name">Nome A–Z</option></select>
+          </div>
+        </div>
+        <div class="filter-row" id="filter-row" aria-label="Filtrar por categoria">
+          <div class="filter-chips">
+            <button class="filter-chip active" data-group="all" type="button">Todos</button>
+            <button class="filter-chip" data-group="Sazonal" type="button">Natal</button>
+            <button class="filter-chip" data-group="Casa, Móveis e Decoração" type="button">Casa</button>
+            <button class="filter-chip" data-group="Beleza e Cuidado Pessoal" type="button">Beleza</button>
+            <button class="filter-chip" data-group="technology" type="button">Tecnologia</button>
+            <button class="filter-chip" data-group="Pet Shop" type="button">Pet Shop</button>
+          </div>
+          <span class="catalog-count">Mostrando <b id="product-visible-count">0</b> de <b id="product-total">210</b></span>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span>🔎</span><b>Nenhum produto encontrado</b><p>Tente outra busca ou escolha uma categoria diferente.</p>
+          <button class="button button-orange" id="clear-filters" type="button">Limpar filtros</button>
+        </div>
+        <div class="load-more-wrap"><button class="button button-dark" id="load-more" type="button">Mostrar mais produtos</button></div>
+        <div class="products-footer"><span>✦</span><p>Uma compra por checkout · cada produto tem seu link individual.</p></div>
+      </section>
+
+      <section class="category-section section-shell" id="categorias">
+        <div class="section-heading">
+          <div><div class="section-kicker">ESCOLHA UM CAMINHO</div><h2>Encontre o presente certo.</h2></div>
+          <a class="text-link" href="#produtos">Ver o catálogo completo <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="category-grid">
+          <button class="category-tile cat-all" data-group="Sazonal" type="button"><span class="category-emoji">🎄</span><span><b>Natal</b><small data-count-for="Sazonal">Produtos sazonais</small></span><span class="category-arrow">↗</span></button>
+          <button class="category-tile cat-home" data-group="Casa, Móveis e Decoração" type="button"><span class="category-emoji">🏡</span><span><b>Casa</b><small data-count-for="Casa, Móveis e Decoração">Decoração & rotina</small></span><span class="category-arrow">↗</span></button>
+          <button class="category-tile cat-beauty" data-group="Beleza e Cuidado Pessoal" type="button"><span class="category-emoji">🧴</span><span><b>Beleza</b><small data-count-for="Beleza e Cuidado Pessoal">Cuidados pessoais</small></span><span class="category-arrow">↗</span></button>
+          <button class="category-tile cat-tech" data-group="technology" type="button"><span class="category-emoji">📱</span><span><b>Tecnologia</b><small data-count-for="technology">Eletrônicos & informática</small></span><span class="category-arrow">↗</span></button>
+          <button class="category-tile cat-paper" data-group="Arte, Papelaria e Armarinho" type="button"><span class="category-emoji">✏️</span><span><b>Papelaria</b><small data-count-for="Arte, Papelaria e Armarinho">Ideias no papel</small></span><span class="category-arrow">↗</span></button>
+          <button class="category-tile cat-style" data-group="Pet Shop" type="button"><span class="category-emoji">🐾</span><span><b>Pet Shop</b><small data-count-for="Pet Shop">Para cães e gatos</small></span><span class="category-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="feature-banner section-shell" id="destaque">
+        <div class="feature-image">
+          <img id="feature-product-image" src="./assets/arvore-natal-malibu.png" alt="Árvore de Natal Malibu decorada, com 120 cm e 250 ramos" loading="lazy" />
+          <span class="feature-image-tag">NATAL ESTTORE</span>
+        </div>
+        <div class="feature-copy">
+          <div class="section-kicker">PRESENTES QUE VIRAM MEMÓRIA</div>
+          <h2>A magia está<br /><em>nos detalhes.</em></h2>
+          <p>Árvores, luzes e enfeites do catálogo Esttore para deixar sua celebração com mais clima de Natal.</p>
+          <a class="button button-dark" href="#produtos" data-group="Sazonal">Ver produtos de Natal <span aria-hidden="true">↗</span></a>
+          <span class="feature-doodle" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="closing-callout">
+        <div class="closing-star" aria-hidden="true">✳</div>
+        <p>O próximo favorito está a um clique de distância.</p>
+        <a href="#produtos">Descobrir agora <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="#"><span class="brand-mark" aria-hidden="true"><img class="brand-logo" src="./assets/esttore-logo.jpg" alt="" /></span><span class="brand-word">esttore<span>.</span></span></a>
+          <p>Descobertas para todos os seus momentos.</p>
+        </div>
+        <div class="footer-column"><b>Explore</b><a href="#categorias">Categorias</a><a href="#produtos">Mais vendidos</a><a href="#destaque">Inspiração</a></div>
+        <div class="footer-column"><b>Atendimento</b><a href="mailto:oi@esttore.com.br">Fale com a gente</a><a href="#produtos">Ajuda e pedidos</a><a href="#produtos">Trocas e devoluções</a></div>
+        <div class="footer-social">
+          <b>Boas descobertas, sempre.</b>
+          <p>Uma loja feita para facilitar suas escolhas.</p>
+          <nav class="social-links" aria-label="Redes sociais da Esttore">
+            <a href="https://www.tiktok.com/@esttore_oficial?lang=pt-BR" target="_blank" rel="noopener noreferrer" aria-label="TikTok da Esttore">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.2a5.4 5.4 0 0 1-3.8-1.6v7.2a5.3 5.3 0 1 1-5.3-5.3c.4 0 .8 0 1.2.1v3.2a2.2 2.2 0 1 0 1.1 2V2.4h3a5.2 5.2 0 0 0 3.8 3.6v3.1Z"/></svg>
+              <span>TikTok</span>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61596746023110&amp;locale=pt_BR" target="_blank" rel="noopener noreferrer" aria-label="Facebook da Esttore">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.6 1.6-1.6h1.7V3.5c-.3 0-1.4-.1-2.7-.1-2.7 0-4.5 1.6-4.5 4.7v1.8H7v3.1h2.6v8z"/></svg>
+              <span>Facebook</span>
+            </a>
+            <a href="https://x.com/contactesttore" target="_blank" rel="noopener noreferrer" aria-label="X da Esttore">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 3h2.8l-6.1 7 7.2 11h-5.6l-4.4-6.6L7 21H4.2l6.5-7.5L3.8 3h5.7l4 6.1zm-1 16h1.6L8.6 4.9H6.9z"/></svg>
+              <span>X</span>
+            </a>
+            <a href="https://www.instagram.com/esttore_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Esttore">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="social-camera-dot" cx="17.5" cy="6.8" r=".8"/></svg>
+              <span>Instagram</span>
+            </a>
+          </nav>
+          <a href="#produtos">Conheça a vitrine <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Esttore. Todos os direitos reservados.</span><span>Catálogo enviado · compra individual por produto</span><a href="#">Voltar ao topo ↑</a></div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
+

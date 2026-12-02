@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f46528" />
+    <meta name="description" content="Veja os detalhes e compre seu produto Esttore." />
+    <title>Produto | Esttore</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="product-page-body">
+    <header class="site-header product-site-header">
+      <a class="brand" href="./index.html" aria-label="Esttore, página inicial">
+        <span class="brand-mark" aria-hidden="true"><img class="brand-logo" src="./assets/esttore-logo.jpg" alt="" /></span>
+        <span class="brand-word">esttore<span>.</span></span>
+      </a>
+      <span class="product-header-note">COMPRA INDIVIDUAL</span>
+      <a class="product-page-back" href="./index.html#produtos">Voltar à loja</a>
+    </header>
+
+    <main class="product-page-main">
+      <p class="product-page-state" id="product-loading" role="status">Carregando produto…</p>
+      <section class="product-page-state product-not-found" id="product-not-found" hidden>
+        <h1>Não encontramos este produto.</h1>
+        <p>Confira o catálogo para escolher outro item.</p>
+        <a class="button button-dark" href="./index.html#produtos">Voltar ao catálogo</a>
+      </section>
+
+      <article class="purchase-page" id="purchase-page" hidden>
+        <div class="purchase-page-visual">
+          <span class="product-tag holiday-tag" id="purchase-tag">Natal Esttore</span>
+          <img id="purchase-image" alt="" />
+        </div>
+
+        <div class="purchase-page-info">
+          <p class="product-page-category" id="purchase-category"></p>
+          <h1 id="purchase-title"></h1>
+          <p class="purchase-page-brand" id="purchase-brand"></p>
+          <div class="purchase-page-price-area">
+            <strong class="purchase-page-price" id="purchase-price"></strong>
+            <p class="purchase-page-installment" id="purchase-installment"></p>
+          </div>
+          <div class="purchase-page-actions">
+            <div class="stock-state" id="purchase-stock-state" role="status" hidden>
+              <span class="stock-state-icon" aria-hidden="true">✦</span>
+              <span class="stock-state-copy"><strong>Muito vendido</strong><small>Temporariamente fora de estoque</small></span>
+            </div>
+            <a class="button button-dark purchase-page-buy" id="purchase-buy" href="#" target="_blank" rel="noopener noreferrer">Comprar este produto</a>
+            <button class="product-favorite purchase-page-favorite" id="purchase-favorite" type="button" aria-label="Adicionar aos favoritos" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 5.7a5.1 5.1 0 0 0-7.2 0L12 6.8l-1.1-1.1a5.1 5.1 0 0 0-7.2 7.2l1.1 1.1L12 21l7.2-7 1.1-1.1a5.1 5.1 0 0 0 0-7.2Z"></path></svg>
+            </button>
+          </div>
+          <p class="checkout-note" id="purchase-checkout-note">A compra é concluída no checkout individual. Consulte frete, prazo e formas de pagamento por lá.</p>
+
+          <section class="purchase-page-section">
+            <h2>Sobre o produto</h2>
+            <p class="purchase-page-description" id="purchase-description"></p>
+          </section>
+          <section class="purchase-page-section purchase-specs-section" id="purchase-specs-section">
+            <h2>Informações do produto</h2>
+            <ul class="purchase-page-specs" id="purchase-specs"></ul>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <footer class="product-page-footer">
+      <a class="brand brand-footer" href="./index.html" aria-label="Esttore, página inicial">
+        <span class="brand-mark" aria-hidden="true"><img class="brand-logo" src="./assets/esttore-logo.jpg" alt="" /></span>
+        <span class="brand-word">esttore<span>.</span></span>
+      </a>
+      <span>Descobertas para todos os seus momentos.</span>
+      <nav class="social-links product-social-links" aria-label="Redes sociais da Esttore">
+        <a href="https://www.tiktok.com/@esttore_oficial?lang=pt-BR" target="_blank" rel="noopener noreferrer" aria-label="TikTok da Esttore">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.2a5.4 5.4 0 0 1-3.8-1.6v7.2a5.3 5.3 0 1 1-5.3-5.3c.4 0 .8 0 1.2.1v3.2a2.2 2.2 0 1 0 1.1 2V2.4h3a5.2 5.2 0 0 0 3.8 3.6v3.1Z"/></svg><span>TikTok</span>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61596746023110&amp;locale=pt_BR" target="_blank" rel="noopener noreferrer" aria-label="Facebook da Esttore">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.6 1.6-1.6h1.7V3.5c-.3 0-1.4-.1-2.7-.1-2.7 0-4.5 1.6-4.5 4.7v1.8H7v3.1h2.6v8z"/></svg><span>Facebook</span>
+        </a>
+        <a href="https://x.com/contactesttore" target="_blank" rel="noopener noreferrer" aria-label="X da Esttore">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 3h2.8l-6.1 7 7.2 11h-5.6l-4.4-6.6L7 21H4.2l6.5-7.5L3.8 3h5.7l4 6.1zm-1 16h1.6L8.6 4.9H6.9z"/></svg><span>X</span>
+        </a>
+        <a href="https://www.instagram.com/esttore_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Esttore">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="social-camera-dot" cx="17.5" cy="6.8" r=".8"/></svg><span>Instagram</span>
+        </a>
+      </nav>
+      <a href="./index.html#produtos">Continuar explorando</a>
+    </footer>
+    <div class="toast" id="product-toast" role="status" aria-live="polite"></div>
+    <script src="./product-page.js" defer></script>
+  </body>
+</html>
+
