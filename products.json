@@ -243,7 +243,7 @@
   },
   {
     "id": "48",
-    "name": "Ariel Fundo do Mar - Mochila de Alça Infantil – leveza e praticidade para…",
+    "name": "Ariel Fundo do Mar - Mochila de Alça Infantil – leveza e praticidade para pequenos aventureiros",
     "brand": "Genérica",
     "price": 119.9,
     "installmentText": "12 parcelas de R$ 9,99 (valor aproximado; consulte as condições no checkout).",
@@ -287,7 +287,7 @@
   },
   {
     "id": "50",
-    "name": "Batman - Mochila de Alça Infantil – Conforto e organização para o dia a dia…",
+    "name": "Batman - Mochila de Alça Infantil – Conforto e organização para o dia a dia escolar",
     "brand": "Genérica",
     "price": 119.9,
     "installmentText": "12 parcelas de R$ 9,99 (valor aproximado; consulte as condições no checkout).",
@@ -309,7 +309,7 @@
   },
   {
     "id": "52",
-    "name": "Ariel - Mochila de Alça Infantil – leveza e praticidade para pequenos…",
+    "name": "Ariel - Mochila de Alça Infantil – leveza e praticidade para pequenos aventureiros",
     "brand": "Genérica",
     "price": 119.9,
     "installmentText": "12 parcelas de R$ 9,99 (valor aproximado; consulte as condições no checkout).",
@@ -331,13 +331,13 @@
   },
   {
     "id": "55",
-    "name": "Batman e Amigos - Mochila de Alça Infantil – Conforto e organização para o dia…",
+    "name": "Batman e Amigos - Mochila de Alça Infantil – Conforto e organização para o dia a dia escolar",
     "brand": "Genérica",
     "price": 119.9,
     "installmentText": "12 parcelas de R$ 9,99 (valor aproximado; consulte as condições no checkout).",
     "category": "Arte, Papelaria e Armarinho > Materiais Escolares",
     "group": "Arte, Papelaria e Armarinho",
-    "image": "https://rihappy.vtexassets.com/arquivos/ids/9034206/17582017048375.jpg?v=638937985083400000",
+    "image": "./assets/product-55-offer.webp",
     "checkout": "https://pay.kaiross.com.br/ic4MalGBEJly",
     "description": "Mochila de Alça Infantil Batman – Design oficial, conforto e organização para o dia a dia escolar A Mochila de Alça Infantil Batman é perfeita para acompanhar as crianças nas aulas, passeios e viagens curtas, unindo estilo super-herói ao conforto necessário para uso diário. O painel frontal traz a arte oficial do Batman em cores vibrantes e detalhes marcantes, estimulando a imaginação dos pequenos e tornando a mochila fácil de identificar. O corpo em poliéster reforçado proporciona leveza e resistência ao desgaste escolar, com compartimento principal amplo para livros, apostilas e estojo, além de bolsos frontais e laterais para garrafinha e pequenos objetos. As alças traseiras são acolchoadas e ajustáveis, garantindo maior conforto no uso prolongado e adaptação a diferentes tamanhos de criança. O fechamento com zíper duplo facilita o acesso aos itens, enquanto a base estruturada oferece",
     "specs": [
@@ -725,7 +725,7 @@
   },
   {
     "id": "95",
-    "name": "Aparador e Depilador Feminino 2 em 1 KMEI USB - KM-1900",
+    "name": "Aparador e Depilador 2 em 1 KMEI USB - KM-1900",
     "brand": "Genérica",
     "price": 119,
     "installmentText": "12 parcelas de R$ 9,92 (valor aproximado; consulte as condições no checkout).",
@@ -753,7 +753,7 @@
     "installmentText": "12 parcelas de R$ 2,92 (valor aproximado; consulte as condições no checkout).",
     "category": "Beleza e Cuidado Pessoal > Higiene Pessoal",
     "group": "Beleza e Cuidado Pessoal",
-    "image": "https://i5.walmartimages.com/seo/12-Piece-Flower-Series-Stainless-Steel-Manicure-and-Pedicure-Set-Elegant-Travel-and-Grooming-Kit-with-PU-Leather-Case-TIKA_cd0ba04d-d678-4a3a-ba86-2d1882a55cb0.6a60ed14ff31efac2338eb882b06a9c2.jpeg",
+    "image": "./assets/product-103-offer.webp",
     "checkout": "https://pay.kaiross.com.br/o0KNYYFPJJWH",
     "description": "Este Conjunto de Manicure de 12 Peças une elegância e funcionalidade em um só produto. Composto por ferramentas essenciais para o cuidado das unhas, ele apresenta estojos com designs exclusivos: desde o clássico xadrez e estampas ornamentais até o couro texturizado. As peças são fabricadas em metal resistente com acabamento polido, garantindo cortes precisos e durabilidade. É o acessório ideal para quem busca manter a higiene e a estética em dia com sofisticação.",
     "specs": [
@@ -819,7 +819,7 @@
     "installmentText": "12 parcelas de R$ 2,42 (valor aproximado; consulte as condições no checkout).",
     "category": "Beleza e Cuidado Pessoal > Higiene Pessoal",
     "group": "Beleza e Cuidado Pessoal",
-    "image": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfsksmiogvlx7a",
+    "image": "./assets/product-117-offer.jpg",
     "checkout": "https://pay.kaiross.com.br/yB2cIZMUTShc",
     "description": "Garanta higiene bucal de alta eficiência e praticidade com o Kit de 50 Fios Dentais em Arco Ultra Fino. Desenvolvido para facilitar a limpeza entre os dentes e abaixo da linha da gengiva, este produto é o aliado perfeito para quem busca um sorriso saudável, no dia a dia ou em viagens;",
     "specs": [
@@ -1151,13 +1151,13 @@
   },
   {
     "id": "120",
-    "name": "Peeling Ultrassônico Facial Limpeza Profunda Esfoliante Removedor Cravos…",
+    "name": "Peeling Ultrassônico Facial Limpeza Profunda Esfoliante Removedor Cravos - (Cores Sortidas) - AJ-F18",
     "brand": "Genérica",
     "price": 56,
     "installmentText": "12 parcelas de R$ 4,67 (valor aproximado; consulte as condições no checkout).",
     "category": "Beleza e Cuidado Pessoal > Tratamentos de Beleza",
     "group": "Beleza e Cuidado Pessoal",
-    "image": "https://http2.mlstatic.com/D_NQ_NP_963649-MLA90320693351_082025-O.webp",
+    "image": "./assets/product-120-offer.webp",
     "checkout": "https://pay.kaiross.com.br/Jlokiu6o32Jt",
     "description": "Descubra o segredo para uma pele impecável com o Peeling Ultrassônico Facial AJ-F18. Esta ferramenta de limpeza profunda e esfoliação utiliza tecnologia ultrassônica para remover impurezas, células mortas, cravos e oleosidade, revelando uma pele visivelmente mais limpa, suave e radiante. Seu design portátil e fácil de usar permite que você realize um tratamento de spa no conforto da sua casa. Disponível nas cores branco e rosa, este aparelho é perfeito para complementar sua rotina de skincare, melhorando a absorção de seus cremes e séruns favoritos. Diga adeus à pele opaca e olá a uma tez luminosa e revitalizada!",
     "specs": [
@@ -1179,7 +1179,7 @@
     "installmentText": "12 parcelas de R$ 9,99 (valor aproximado; consulte as condições no checkout).",
     "category": "Beleza e Cuidado Pessoal > Tratamentos de Beleza",
     "group": "Beleza e Cuidado Pessoal",
-    "image": "https://down-br.img.susercontent.com/file/sg-11134201-8260g-ml50ib37943k8b",
+    "image": "./assets/product-201-offer.png",
     "checkout": "https://pay.kaiross.com.br/qkxnzAKLTIkV",
     "description": "Está em busca de uma solução eficaz para combater os sinais de envelhecimento? O Massageador Facial Redutor de Papadas, Rugas e Flacidez é o aliado que você precisa. Desenvolvido para oferecer um tratamento intensivo e eficaz, este aparelho de beleza ajuda a suavizar rugas e flacidez no rosto e pescoço, devolvendo firmeza e juventude à sua pele. Equipado com tecnologia de vibração de alta intensidade, o massageador promove a microcirculação, reduz inchaços, limpa os poros e estimula os músculos faciais, oferecendo uma experiência de cuidado facial completa. Ao utilizá-lo em conjunto com seus séruns e cremes preferidos, você potencializa a absorção dos ativos, garantindo um tratamento profundo e resultados visíveis. Além de relaxar, ele transforma a sua rotina de cuidados diários em um verdadeiro ritual de beleza. Imagine ter um tratamento de spa em casa, sempre ao seu alcance. Com movime",
     "specs": []
@@ -1236,7 +1236,7 @@
     "installmentText": "12 parcelas de R$ 12,50 (valor aproximado; consulte as condições no checkout).",
     "category": "Casa, Móveis e Decoração > Cozinha",
     "group": "Casa, Móveis e Decoração",
-    "image": "https://brasfootpresentes.com.br/media/catalog/product/cache/1/image/1200x1200/9df78eab33525d08d6e5fb8d27136e95/v/n/vnc-p371-01-kit_chef_6_parts_-_preto_3d.jpg",
+    "image": "./assets/product-10.png",
     "checkout": "https://pay.kaiross.com.br/czClzw6SrNSF",
     "description": "Eleve o nível da sua cozinha com o Jogo de Facas do Chef Profissional, um conjunto completo para quem valoriza precisão, estilo e durabilidade. Ideal tanto para chefs experientes quanto para entusiastas da culinária, este kit é perfeito para preparar desde cortes finos até carnes robustas para o churrasco. Destaques do Produto: Qualidade Premium: Fabricadas em aço inoxidável de alta resistência, as facas oferecem durabilidade, resistência à corrosão e cortes precisos para diversas necessidades. Lâminas Super Afiadas: Projetadas para cortes rápidos e sem esforço, garantindo eficiência tanto na cozinha quanto no churrasco. Design Elegante: Com acabamento na cor preta premium, as facas combinam estilo e funcionalidade, tornando-se um item sofisticado em qualquer cozinha. Pegada Confortável: Os cabos ergonômicos proporcionam um manuseio seguro e confortável, reduzindo a fadiga durante o uso",
     "specs": [
@@ -1513,7 +1513,7 @@
     "installmentText": "12 parcelas de R$ 5,42 (valor aproximado; consulte as condições no checkout).",
     "category": "Casa, Móveis e Decoração > Segurança para Casa",
     "group": "Casa, Móveis e Decoração",
-    "image": "https://americanas.vtexassets.com/arquivos/ids/16875552/7420160641_5_xlarge.jpg?v=638754718226300000",
+    "image": "./assets/product-179-offer.webp",
     "checkout": "https://pay.kaiross.com.br/FVmOfdePzRM0",
     "description": "Apresentamos a Campainha Sem Fio ML-A05, a solução definitiva para quem busca praticidade, modernidade e eficiência em um único produto. Desenvolvida para simplificar sua vida, esta campainha elimina a necessidade de fiação complexa, permitindo uma instalação rápida e sem complicações. O design elegante e minimalista, em branco com detalhes azuis, se integra perfeitamente a qualquer ambiente, seja em sua casa, escritório ou estabelecimento comercial. Com sua operação bivolt (110V-220V), você tem a flexibilidade de utilizá-la em qualquer tomada, garantindo que você nunca mais perca uma visita, entrega ou cliente. A qualidade e confiabilidade LUKTON garantem um funcionamento impecável e duradouro, tornando seu dia a dia mais tranquilo e organizado.",
     "specs": [
@@ -1614,7 +1614,7 @@
     "installmentText": "12 parcelas de R$ 4,99 (valor aproximado; consulte as condições no checkout).",
     "category": "Celulares e Telefones > Acessórios para Celulares",
     "group": "Celulares e Telefones",
-    "image": "https://jonhvariedades.meucatalogofacil.com/_core/_uploads/2025/11/1013131125167kjdh3ag.png",
+    "image": "./assets/product-185.png",
     "checkout": "https://pay.kaiross.com.br/t4N4jnv9RVM4",
     "description": "O X68 é um suporte magnético multifuncional desenvolvido para fixar smartphones com segurança e praticidade. Seu sistema de sucção a vácuo combinado com ímãs de alta potência garante estabilidade e firmeza em diferentes tipos de superfície. O suporte conta com uma estrutura ajustável e giratória de 360°, permitindo posicionar o celular em diversos ângulos para melhor visualização. Possui design compacto, fácil de instalar e de operar com apenas uma mão, ideal para uso em veículos, mesas de escritório ou superfícies domésticas. Materiais e acabamento Corpo fabricado em liga metálica de alumínio e ABS de alta resistência Base com camada de silicone antiderrapante para melhor fixação e proteção contra riscos Ímãs de neodímio N52, com forte poder de atração magnética Superfície lisa e resistente à oxidação, proporcionando maior durabilidade Principais recursos Fixação magnética potente: mant",
     "specs": [
@@ -1769,7 +1769,7 @@
     "installmentText": "12 parcelas de R$ 4,16 (valor aproximado; consulte as condições no checkout).",
     "category": "Celulares e Telefones > Smartwatches e Acessórios",
     "group": "Celulares e Telefones",
-    "image": "https://rimage.ripley.cl/home.ripley/Attachment/MKP/7762/MPM10001921396/full_image-1.jpeg",
+    "image": "./assets/product-3.png",
     "checkout": "https://pay.kaiross.com.br/I7QtnOUqhGMk",
     "description": "Relógio Digital SKMEI Resistente à Água – Praticidade, Estilo e Durabilidade para o Dia a Dia O relógio digital SKMEI é referência quando se busca um modelo robusto, funcional e confiável para uso diário, esportivo ou casual. Com alta resistência à água e múltiplas funções inteligentes, ele se adapta a diversas rotinas – desde atividades físicas até situações do cotidiano.",
     "specs": [
@@ -1923,7 +1923,7 @@
     "installmentText": "12 parcelas de R$ 6,58 (valor aproximado; consulte as condições no checkout).",
     "category": "Eletrodomésticos > Pequenos Eletrodomésticos",
     "group": "Eletrodomésticos",
-    "image": "https://m.media-amazon.com/images/I/61Wpi%2Bk9IwL._AC_SL500_.jpg",
+    "image": "./assets/product-81-offer.jpg",
     "checkout": "https://pay.kaiross.com.br/oqtkqQX9E34j",
     "description": "Removedor de Cravos e Espinhas a Vácuo – Aparelho Recarregável com Sucção e Ponteiras para Acne O Removedor de Cravos e Espinhas a Vácuo é um aparelho facial recarregável que utiliza sucção controlada para auxiliar na remoção de cravos, espinhas superficiais e excesso de oleosidade, deixando a pele com aspecto mais limpo e poros menos aparentes. Ele conta com níveis de sucção ajustáveis e diferentes ponteiras, permitindo adaptar a intensidade e o formato à sensibilidade da pele e às áreas do rosto, como nariz, queixo e testa. O design ergonômico facilita o manuseio, enquanto a bateria recarregável via USB torna o uso prático tanto em casa quanto em viagens. POR QUE ESCOLHER ESSE PRODUTO? Limpeza profunda em casa: a sucção a vácuo ajuda a remover cravos, resíduos de maquiagem e oleosidade acumulada, contribuindo para uma rotina de skincare mais completa. Ajuste para vários tipos de pele:",
     "specs": [
@@ -2268,13 +2268,13 @@
   },
   {
     "id": "198",
-    "name": "Jogo de Ferramentas com 46 Peças Soquete Aço c/ Maleta uso Automotível e…",
+    "name": "Jogo de Ferramentas com 46 Peças Soquete Aço c/ Maleta uso Automotível e Doméstico (Cores Sortidas) | AJ-R17-H",
     "brand": "Genérica",
     "price": 90,
     "installmentText": "12 parcelas de R$ 7,50 (valor aproximado; consulte as condições no checkout).",
     "category": "Ferramentas > Ferramentas Manuais",
     "group": "Ferramentas",
-    "image": "https://telotenemos.cl/cdn/shop/products/D_851269-MLC42872667966_072020-O_1200x1034.jpg?v=1691613921",
+    "image": "./assets/product-198-offer.jpg",
     "checkout": "https://pay.kaiross.com.br/gC2apGw2obp0",
     "description": "Jogo de Ferramentas com 46 Peças Soquete Aço c/ Maleta uso Automotível e Doméstico Um conjunto essencial de 45 Peças + 1 Maleta para quem busca eficiência e praticidade em diversas tarefas é projetado para atender desde serviços automotivos até reparos domésticos e industriais. Fabricado em aço de alta qualidade, este kit garante resistência, durabilidade e um desempenho excepcional em todas as aplicações. DESTAQUES DO PRODUTO Variedade de Componentes : Inclui soquetes em diferentes tamanhos, catracas, extensões e adaptadores, permitindo maiores especificidades para diversos tipos de trabalho. Organização e Praticidade : Os itens são armazenados em uma maleta resistente de termoplástico, facilitando o transporte e o acesso rápido às ferramentas. Durabilidade Superior : Fabricado em aço, o kit oferece resistência à corrosão e ao desgaste, garantindo uma vida útil prolongada. Encaixe Segur",
     "specs": [
@@ -2290,13 +2290,13 @@
   },
   {
     "id": "73",
-    "name": "Azul - Confete Chá Revelação Gênero 10g Papel Seda Festa Bebê Surpresa…",
+    "name": "Azul - Confete Chá Revelação Gênero 10g Papel Seda Festa Bebê Surpresa Decoração Balão",
     "brand": "Genérica",
     "price": 19.9,
     "installmentText": "12 parcelas de R$ 1,66 (valor aproximado; consulte as condições no checkout).",
     "category": "Festa > Chá Revelação",
     "group": "Festa",
-    "image": "https://opafestas.com.br/cdn/shop/files/IMG_5301.jpg?v=1769179921&width=1445",
+    "image": "./assets/product-73-offer.jpg",
     "checkout": "https://pay.kaiross.com.br/5ObXzbcTOo5E",
     "description": "Confete Chá Revelação Gênero 10g Papel Seda Festa Bebê Surpresa Decoração Balão Crie um momento mágico e inesquecível no seu Chá Revelação com nosso Confete de Papel Seda exclusivo! Disponível na cor vibrante Azul para Menino, este confete é perfeito para preencher balões gigantes, caixas surpresa ou ser lançado para revelar o sexo do seu bebê de forma emocionante. Feito de papel seda leve, ele flutua suavemente, garantindo um efeito visual deslumbrante e fotos incríveis. Celebre a chegada do seu pequeno com muita alegria e uma explosão de cor!",
     "specs": [
@@ -2312,13 +2312,13 @@
   },
   {
     "id": "89",
-    "name": "Rosa - Confete Chá Revelação Gênero 10g Papel Seda Festa Bebê Surpresa…",
+    "name": "Rosa - Confete Chá Revelação Gênero 10g Papel Seda Festa Bebê Surpresa Decoração Balão",
     "brand": "Genérica",
     "price": 19.9,
     "installmentText": "12 parcelas de R$ 1,66 (valor aproximado; consulte as condições no checkout).",
     "category": "Festa > Chá Revelação",
     "group": "Festa",
-    "image": "https://cdn.awsli.com.br/600x450/1323/1323915/produto/308523257/1abe990c7ca71eb89bb33805fd834974-a7hczocvxi.jpg",
+    "image": "./assets/product-89-offer.jpg",
     "checkout": "https://pay.kaiross.com.br/7LlbJB11p8Pn",
     "description": "Confete Chá Revelação Gênero 10g Papel Seda Festa Bebê Surpresa Decoração Balão Crie um momento mágico e inesquecível no seu Chá Revelação com nosso Confete de Papel Seda exclusivo! Disponível na cor vibrante Rosa para Menina, este confete é perfeito para preencher balões gigantes, caixas surpresa ou ser lançado para revelar o sexo do seu bebê de forma emocionante. Feito de papel seda leve, ele flutua suavemente, garantindo um efeito visual deslumbrante e fotos incríveis. Celebre a chegada do seu pequeno com muita alegria e uma explosão de cor!",
     "specs": [
@@ -2334,13 +2334,13 @@
   },
   {
     "id": "74",
-    "name": "Azul - Cortina Franja Metálica 1x2m Painel Decoração Festa Fundo Fotográfico…",
+    "name": "Azul - Cortina Franja Metálica 1x2m Painel Decoração Festa Fundo Fotográfico Cenário",
     "brand": "Genérica",
     "price": 19.9,
     "installmentText": "12 parcelas de R$ 1,66 (valor aproximado; consulte as condições no checkout).",
     "category": "Festa > Cortinas de Festas",
     "group": "Festa",
-    "image": "https://www.creatuglobo.com/cdn/shop/files/Tiraazul_1024x1024%402x.png?v=1752853869",
+    "image": "./assets/product-74-offer.webp",
     "checkout": "https://pay.kaiross.com.br/wyOX1TBfVW9k",
     "description": "Cortina Franja Metálica Azul 1x2m Painel Decoração Festa Fundo Fotográfico Cenário Transforme sua festa em um evento inesquecível com a Cortina de Franja Metálica! Perfeita para criar um fundo fotográfico glamouroso, painel de mesa de doces ou simplesmente dar um toque de brilho e alegria ao seu ambiente. Ideal para aniversários, formaturas, casamentos, chás de bebê e qualquer celebração que mereça um toque especial. Fácil de instalar e reutilizável, ela proporciona um efeito visual deslumbrante que encantará seus convidados. Crie momentos mágicos e fotos incríveis com esta decoração vibrante e cheia de estilo!",
     "specs": [
@@ -2356,13 +2356,13 @@
   },
   {
     "id": "75",
-    "name": "Pink - Cortina Franja Metálica 1x2m Painel Decoração Festa Fundo Fotográfico…",
+    "name": "Pink - Cortina Franja Metálica 1x2m Painel Decoração Festa Fundo Fotográfico Cenário",
     "brand": "Genérica",
     "price": 19.9,
     "installmentText": "12 parcelas de R$ 1,66 (valor aproximado; consulte as condições no checkout).",
     "category": "Festa > Cortinas de Festas",
     "group": "Festa",
-    "image": "https://images.tcdn.com.br/img/img_prod/746520/cortina_metalizada_de_fita_rosa_pink_1mx2m_5804655_2_25cbba45538b0e5a437700b38245fd8f.jpg",
+    "image": "./assets/product-75-offer.webp",
     "checkout": "https://pay.kaiross.com.br/oPK1eOfQWyGd",
     "description": "Cortina Franja Metálica Pink 1x2m Painel Decoração Festa Fundo Fotográfico Cenário Transforme sua festa em um evento inesquecível com a Cortina de Franja Metálica! Perfeita para criar um fundo fotográfico glamouroso, painel de mesa de doces ou simplesmente dar um toque de brilho e alegria ao seu ambiente. Ideal para aniversários, formaturas, casamentos, chás de bebê e qualquer celebração que mereça um toque especial. Fácil de instalar e reutilizável, ela proporciona um efeito visual deslumbrante que encantará seus convidados. Crie momentos mágicos e fotos incríveis com esta decoração vibrante e cheia de estilo!",
     "specs": [
@@ -2384,7 +2384,7 @@
     "installmentText": "12 parcelas de R$ 1,66 (valor aproximado; consulte as condições no checkout).",
     "category": "Festa > Cortinas de Festas",
     "group": "Festa",
-    "image": "https://maxfesta.vtexassets.com/arquivos/ids/173169/cortina-metalizada-prata.jpg?v=637979901787500000",
+    "image": "./assets/product-76.png",
     "checkout": "https://pay.kaiross.com.br/pIi79Y5E1ish",
     "description": "Cortina Franja Metálica Prata 1x2m Painel Decoração Festa Fundo Fotográfico Cenário Transforme sua festa em um evento inesquecível com a Cortina de Franja Metálica! Perfeita para criar um fundo fotográfico glamouroso, painel de mesa de doces ou simplesmente dar um toque de brilho e alegria ao seu ambiente. Ideal para aniversários, formaturas, casamentos, chás de bebê e qualquer celebração que mereça um toque especial. Fácil de instalar e reutilizável, ela proporciona um efeito visual deslumbrante que encantará seus convidados. Crie momentos mágicos e fotos incríveis com esta decoração vibrante e cheia de estilo!",
     "specs": [
@@ -2577,7 +2577,7 @@
     "installmentText": "12 parcelas de R$ 2,49 (valor aproximado; consulte as condições no checkout).",
     "category": "Garrafa > Acessórios para Garrafas",
     "group": "Garrafa",
-    "image": "https://mybestoficial.com/cdn/shop/files/image-generic-landscape__2.webp?v=1743372040&width=1080",
+    "image": "./assets/product-62-offer.webp",
     "checkout": "https://pay.kaiross.com.br/GxvEfHoC4293",
     "description": "Cápsula de Aroma MyBest – Inovação em Hidratação com Estímulo Olfativo para Garrafas Transforme sua rotina de hidratação com a Cápsula de Aroma MyBest. Este dispositivo inovador foi desenvolvido para quem deseja tornar o hábito de beber água mais prazeroso, oferecendo uma experiência sensorial única ao combinar o ato de beber com a percepção de sabor através do aroma. Ideal para acompanhar suas garrafas de uso diário, a cápsula é a solução prática para quem busca uma alternativa saudável aos sucos e refrigerantes, permitindo que você se mantenha hidratado com um toque extra de criatividade. CARACTERÍSTICA DO PRODUTO Tecnologia de Estimulação Sensorial: Utiliza a percepção olfativa para criar a sensação de sabor sem a necessidade de adição de açúcares ou componentes artificiais na água. Design Ergonômico: Formato compacto projetado para o encaixe preciso no bocal da garrafa, garantindo fa",
     "specs": []
@@ -2755,7 +2755,7 @@
     "installmentText": "12 parcelas de R$ 12,50 (valor aproximado; consulte as condições no checkout).",
     "category": "Informática > Acessórios para PC Gaming",
     "group": "Informática",
-    "image": "https://cdn.awsli.com.br/800x800/1040/1040743/produto/399940769/d_nq_np_2x_980517-mlb89700086213_082025-f-mjby49iz2s.webp",
+    "image": "./assets/product-183-offer.webp",
     "checkout": "https://pay.kaiross.com.br/Mz2CXVy8aiuh",
     "description": "Fone + Microfone Headset Gamer RGB - P2, P3 ou Adaptador (incluso na caixa) Mantenha-se à frente dos seus oponentes e jogue com conforto usando o headset Gamer RGB. Ele garante uma comunicação clara com sua equipe graças ao microfone acoplado ao fone, enquanto os drivers de ímã de neodímio oferecem áudio de alta fidelidade com graves potentes. O design ergonômico, com faixa de cabeça e almofadas auriculares macias, permite longas horas de uso sem desconforto, seja jogando ou assistindo a filmes. Este headset versátil é compatível com uma variedade de plataformas, incluindo PC, notebooks, consoles, celulares e tablets, conectando-se facilmente através do cabo P2 de 2,2 metros ou do adaptador P3. Projetado para proporcionar um som imersivo e realista, elevando sua experiência de jogo a um novo nível.",
     "specs": [
@@ -2821,7 +2821,7 @@
     "installmentText": "12 parcelas de R$ 15,75 (valor aproximado; consulte as condições no checkout).",
     "category": "Informática > Monitores e Acessórios",
     "group": "Informática",
-    "image": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/634821/Suporte-De-Mesa-Para-Monitor-Pist-o-A-G-s-Articulado-Gamer_1725980689_gg.jpg",
+    "image": "./assets/product-157-offer.jpg",
     "checkout": "https://pay.kaiross.com.br/86Osonq9g6ET",
     "description": "O braço de montagem Ergo Elements Premium é a solução perfeita para otimizar seu espaço de trabalho e melhorar sua postura durante o trabalho. Projetado com materiais de alta qualidade, este braço de montagem é resistente e durável, garantindo um suporte seguro para seu monitor de tela dupla. Seu design ergonômico permite ajustar a altura, a inclinação e o ângulo de seus monitores, proporcionando uma experiência de visualização confortável e personalizada. Além disso, seu sistema de gerenciamento de cabos mantém sua mesa arrumada e sem emaranhados. Aumente sua produtividade e reduza a tensão no pescoço e nas costas com o braço de montagem Ergo Elements Premium.",
     "specs": [
@@ -2843,7 +2843,7 @@
     "installmentText": "12 parcelas de R$ 16,42 (valor aproximado; consulte as condições no checkout).",
     "category": "Informática > Periféricos para PC",
     "group": "Informática",
-    "image": "https://teminformatica.com.br/image/cache/catalog/Fotos%20Produtos/m19156%20%281%29-1100x1100.png",
+    "image": "./assets/product-142-offer.png",
     "checkout": "https://pay.kaiross.com.br/P7WvXcrHNP6E",
     "description": "Garanta mais agilidade e profissionalismo no seu negócio com a Impressora Térmica Portátil Fitoma MO-5812! Ideal para empreendedores, vendedores externos, entregadores, food trucks e pequenos comércios. Conecte-se via Bluetooth ao seu smartphone, tablet ou notebook e imprima recibos, comandas, pedidos e notas não fiscais de forma rápida e eficiente. Seu design compacto e bateria de longa duração oferecem total mobilidade para você não perder nenhuma venda. Leve a eficiência para onde seu trabalho for!",
     "specs": [
@@ -2859,13 +2859,13 @@
   },
   {
     "id": "143",
-    "name": "PRETO - Kit Fone de Ouvido Bluetooth Tune 510 + Conjunto Teclado e Mouse Sem Fio",
+    "name": "BRANCO - Kit Fone de Ouvido Bluetooth Tune 510 + Conjunto Teclado e Mouse Sem Fio",
     "brand": "Genérica",
     "price": 169,
     "installmentText": "12 parcelas de R$ 14,08 (valor aproximado; consulte as condições no checkout).",
     "category": "Informática > Periféricos para PC",
     "group": "Informática",
-    "image": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj3eyo3zjs3l91",
+    "image": "./assets/product-143-offer.jpg",
     "checkout": "https://pay.kaiross.com.br/K0GoDHvgp5oW",
     "description": "Kit de Produtividade e Lazer: Fone de Ouvido Bluetooth Tune 510 + Conjunto Teclado e Mouse Sem Fio Eleve sua produtividade e desfrute de entretenimento de alta qualidade com este kit completo, ideal para trabalho, estudos e lazer. A combinação do renomado fone de ouvido Tune 510 com um prático conjunto de teclado e mouse sem fio oferece a liberdade e a flexibilidade que você precisa para seu notebook, tablet ou smartphone. Fone de Ouvido sem Fio Bluetooth Tune 510 Premium:",
     "specs": [
@@ -3133,7 +3133,7 @@
     "installmentText": "12 parcelas de R$ 96,58 (valor aproximado; consulte as condições no checkout).",
     "category": "Informática > Portáteis e Acessórios",
     "group": "Informática",
-    "image": "https://img1.tongtool.com/u/hfhinqlofjhjjehofnpokohkhhkohoilnjlgAGxU.jpg",
+    "image": "./assets/hd-unionsine-1tb.png",
     "checkout": "https://pay.kaiross.com.br/YzI55FawzVPs",
     "description": "HD Externo Portátil UnionSine 1TB Preto | USB 3.0 Rápido e Seguro | Armazenamento de Dados com Design Premium Chega de preocupação com a perda de fotos, vídeos e documentos importantes! Com o HD Externo Portátil UnionSine 1TB, você garante a segurança das suas memórias e arquivos mais valiosos, liberando espaço em seus dispositivos e proporcionando a tranquilidade que você merece. Sinta a liberdade de ter tudo à mão, sempre que precisar, com a certeza de que está guardado em segurança. Pensado para o seu dia a dia, este HD externo é a definição de praticidade. Basta conectar ao seu computador, notebook ou console e começar a usar. Sem instalações complicadas, sem drivers extras. Ideal para estudantes, profissionais e entusiastas que precisam de um armazenamento extra confiável e acessível, tornando a gestão dos seus arquivos uma tarefa fácil e intuitiva. Com um design elegante e moderno,",
     "specs": [
@@ -3155,7 +3155,7 @@
     "installmentText": "12 parcelas de R$ 32,50 (valor aproximado; consulte as condições no checkout).",
     "category": "Informática > Portáteis e Acessórios",
     "group": "Informática",
-    "image": "https://tshop.r10s.jp/vicsystore/cabinet/g/10/e90uzvn08t.jpg?fitin=720%3A720",
+    "image": "./assets/hd-unionsine-500gb.png",
     "checkout": "https://pay.kaiross.com.br/REaxXoimXWXv",
     "description": "HD Externo Portátil UnionSine 500GB Preto | USB 3.0 Rápido e Seguro | Armazenamento de Dados com Design Premium Chega de preocupação com a perda de fotos, vídeos e documentos importantes! Com o HD Externo Portátil UnionSine 500GB, você garante a segurança das suas memórias e arquivos mais valiosos, liberando espaço em seus dispositivos e proporcionando a tranquilidade que você merece. Sinta a liberdade de ter tudo à mão, sempre que precisar, com a certeza de que está guardado em segurança. Pensado para o seu dia a dia, este HD externo é a definição de praticidade. Basta conectar ao seu computador, notebook ou console e começar a usar. Sem instalações complicadas, sem drivers extras. Ideal para estudantes, profissionais e entusiastas que precisam de um armazenamento extra confiável e acessível, tornando a gestão dos seus arquivos uma tarefa fácil e intuitiva. Com um design elegante e mode",
     "specs": [
@@ -3188,7 +3188,7 @@
   },
   {
     "id": "4",
-    "name": "Relogio masculino quartz ultrafino resistente a agua com calendario",
+    "name": "Relogio quartz ultrafino resistente a agua com calendario",
     "brand": "Não informada na fonte",
     "price": 145,
     "installmentText": "12 parcelas de R$ 12,08 (valor aproximado; consulte as condições no checkout).",
@@ -3202,7 +3202,7 @@
   },
   {
     "id": "5",
-    "name": "Relogio Masculino Quartz com Pulseira de Silicone, Modelo Yacht 40mm, Silver…",
+    "name": "Relogio Quartz com Pulseira de Silicone, Modelo Yacht 40mm, Silver…",
     "brand": "Generica",
     "price": 189.9,
     "installmentText": "12 parcelas de R$ 15,83 (valor aproximado; consulte as condições no checkout).",
@@ -3216,21 +3216,21 @@
   },
   {
     "id": "6",
-    "name": "Relogio Feminino Quartzo a Prova d Agua Estilo Ocean Heart Star Of The Sea",
+    "name": "Relogio Quartzo a Prova d Agua Estilo Ocean Heart Star Of The Sea",
     "brand": "Generica",
-    "price": 239.9,
-    "installmentText": "12 parcelas de R$ 19,99 (valor aproximado; consulte as condições no checkout).",
+    "price": 158.9,
+    "installmentText": "12 parcelas de R$ 16,41 (valor aproximado; consulte as condições no checkout).",
     "category": "Joias e Relógios > Relógios",
     "group": "Joias e Relógios",
-    "image": "https://cbu01.alicdn.com/img/ibank/O1CN01vHSHBk1KBl3UDo7Co_!!2220543281126-0-cib.jpg",
-    "checkout": "https://pay.kaiross.com.br/HzMxwy91bwPZ",
+    "image": "./assets/product-6.jpg",
+    "checkout": "https://pay.kaiross.com.br/f5izUj8n8xHk",
     "description": "Destaques para o comprador: 1) Visual Ocean Heart elegante e feminino. 2) Movimento de quartzo com boa precisao no dia a dia. 3) Resistente a agua para uso cotidiano. Especificacoes (variacao unica): Estilo: relogio feminino Movimento: quartzo Funcao: resistente a agua Cor/Modelo: Star Of The Sea Cenarios de uso: trabalho, encontro, festa e presente.",
     "specs": [],
-    "soldOut": true
+    "soldOut": false
   },
   {
     "id": "7",
-    "name": "Relogio masculino esportivo quartz multifuncao resistente a agua",
+    "name": "Relogio esportivo quartz multifuncao resistente a agua",
     "brand": "Generica",
     "price": 259,
     "installmentText": "12 parcelas de R$ 21,58 (valor aproximado; consulte as condições no checkout).",
@@ -3244,7 +3244,7 @@
   },
   {
     "id": "8",
-    "name": "Relogio Masculino Estilo Diver com Pulseira de Silicone, Luminoso e Resistente…",
+    "name": "Relogio Estilo Diver com Pulseira de Silicone, Luminoso e Resistente…",
     "brand": "Generica",
     "price": 390,
     "installmentText": "12 parcelas de R$ 32,50 (valor aproximado; consulte as condições no checkout).",
@@ -3258,7 +3258,7 @@
   },
   {
     "id": "9",
-    "name": "Relogio Masculino Esportivo Quartzo, Multifuncional e Resistente a Agua, Aco…",
+    "name": "Relogio Esportivo Quartzo, Multifuncional e Resistente a Agua, Aco…",
     "brand": "Generica",
     "price": 259,
     "installmentText": "12 parcelas de R$ 21,58 (valor aproximado; consulte as condições no checkout).",
@@ -3342,7 +3342,7 @@
   },
   {
     "id": "21",
-    "name": "Relogio feminino quartz resistente a agua estilo elegante",
+    "name": "Relogio quartz resistente a agua estilo elegante",
     "brand": "Generica",
     "price": 239.9,
     "installmentText": "12 parcelas de R$ 19,99 (valor aproximado; consulte as condições no checkout).",
@@ -3404,7 +3404,7 @@
     "installmentText": "12 parcelas de R$ 4,92 (valor aproximado; consulte as condições no checkout).",
     "category": "Pet Shop > Cães e Gatos",
     "group": "Pet Shop",
-    "image": "https://playtrixlab.com/cdn/shop/files/BB0_eb36916e-663a-4363-9391-d4c35c8a4d62.jpg?v=1761122361",
+    "image": "./assets/product-65.png",
     "checkout": "https://pay.kaiross.com.br/pRKx4ruHLkjt",
     "description": "Bola Inteligente para Pets – Brinquedo Interativo Automático Recarregável A Bola Inteligente para Pets é o brinquedo perfeito para manter cães e gatos ativos, entretidos e estimulados, mesmo quando estão sozinhos. Com movimento automático e sensores sensíveis ao toque, a bolinha reage ao contato do pet, movimentando-se aleatoriamente para incentivar brincadeiras, caça e exercícios físicos. Esse estímulo é essencial para combater o tédio, prevenir comportamentos destrutivos e contribuir para a saúde mental e física do seu animal de estimação. Feita de material resistente, seguro para as patinhas e dentes do pet, além de ser fácil de limpar e recarregar via USB, esta bola é portátil e ideal para uso em casa ou em viagens. POR QUE ESCOLHER ESSE PRODUTO?: Estímulo inteligente e contínuo: sensores de toque e movimento aleatório mantêm o pet interessado, promovendo brincadeiras interativas e e",
     "specs": [
@@ -3452,7 +3452,7 @@
     "installmentText": "12 parcelas de R$ 16,58 (valor aproximado; consulte as condições no checkout).",
     "category": "Pet Shop > Cães e Gatos",
     "group": "Pet Shop",
-    "image": "https://hoso.cl/cdn/shop/files/D_NQ_NP_882648-MLA99985078991_112025-F.jpg?v=1773124085",
+    "image": "./assets/product-68.png",
     "checkout": "https://pay.kaiross.com.br/zhOB9GvDCxfO",
     "description": "Máquina Tosa Pet Profissional Silenciosa Kit 12 Peças Aparador Pelos Cães Gatos Sem Fio Recarregável Completo Imagine a alegria de ver seu pet sempre lindo e confortável, com uma pelagem impecável, tosada no conforto e segurança do seu lar! Com o Kit Profissional AN.JGG, essa realidade está ao seu alcance. Esqueça o estresse das idas e vindas ao pet shop e as despesas frequentes. Agora, você pode criar momentos de carinho e cuidado, fortalecendo o laço com seu melhor amigo. Este kit premium de 12 peças foi pensado para oferecer uma experiência de tosa tranquila e eficiente. A máquina de tosa possui um design elegante e ergonômico na cor dourada, que se encaixa perfeitamente na sua mão, proporcionando um manuseio fácil e preciso. Além de sua beleza, é extremamente silenciosa, ideal para não assustar os animais mais sensíveis, garantindo um processo suave e sem traumas. Com lâminas afiadas",
     "specs": [
@@ -3713,7 +3713,7 @@
     "installmentText": "12 parcelas de R$ 11,58 (valor aproximado; consulte as condições no checkout).",
     "category": "Sazonal > Natal",
     "group": "Sazonal",
-    "image": "https://static.biano.sk/i/product/1020-1020/85/19/a4/7fe1902a26d394335c59c7fd645f23506b8f015a-bestent-girlanda-vianocna-200cm-snowy.webp",
+    "image": "./assets/product-160.png",
     "checkout": "https://pay.kaiross.com.br/nbnGJZqxS2Vh",
     "description": "Festão de Natal c/ Ponta Branca 17x2 Enfeite Natal Este Festão de Natal Nevado é a escolha ideal para quem busca uma decoração natalina com grande impacto visual e volume. 17 cm de espessura e 2 metros de comprimento, ele se destaca dos modelos finos convencionais, garantindo uma presença exuberante em qualquer ambiente. A combinação de verde escuro profundo na base com as pontas brancas cria um realista e charmoso \"efeito nevado\", evocando o espírito aconchegante e mágico do inverno. Extremamente versátil, este festão é ideal para preencher espaços, sendo perfeito para envolver corrimãos de escadas, enfeitar portas e janelas, ou adicionar densidade e contraste à sua árvore de Natal. Sua estrutura aramada facilita a modelagem e fixação, garantindo uma decoração durável e flexível. POR QUE ESCOLHER ESSE ENFEITE? Volume Superior: Com 17 cm de espessura, oferece densidade e um visual mais s",
     "specs": [
@@ -3753,7 +3753,7 @@
     "installmentText": "12 parcelas de R$ 6,58 (valor aproximado; consulte as condições no checkout).",
     "category": "Sazonal > Natal",
     "group": "Sazonal",
-    "image": "https://static.biano.sk/i/product/1020-1020/85/19/a4/7fe1902a26d394335c59c7fd645f23506b8f015a-bestent-girlanda-vianocna-200cm-snowy.webp",
+    "image": "./assets/product-162.png",
     "checkout": "https://pay.kaiross.com.br/5VEMNQF3szTj",
     "description": "Festão de Natal c/ Ponta Branca 17x2 Enfeite Natal Este Festão de Natal Nevado é a escolha ideal para quem busca uma decoração natalina com grande impacto visual e volume. 17 cm de espessura e 2 metros de comprimento, ele se destaca dos modelos finos convencionais, garantindo uma presença exuberante em qualquer ambiente. A combinação de verde escuro profundo na base com as pontas brancas cria um realista e charmoso \"efeito nevado\", evocando o espírito aconchegante e mágico do inverno. Extremamente versátil, este festão é ideal para preencher espaços, sendo perfeito para envolver corrimãos de escadas, enfeitar portas e janelas, ou adicionar densidade e contraste à sua árvore de Natal. Sua estrutura aramada facilita a modelagem e fixação, garantindo uma decoração durável e flexível. POR QUE ESCOLHER ESSE ENFEITE? Volume Superior: Com 17 cm de espessura, oferece densidade e um visual mais s",
     "specs": [
@@ -3838,7 +3838,7 @@
     "installmentText": "12 parcelas de R$ 4,16 (valor aproximado; consulte as condições no checkout).",
     "category": "Sazonal > Natal",
     "group": "Sazonal",
-    "image": "https://cdn.cdon.com/media-dynamic/images/product/cloud/store/HolidayOrnaments/000/215/450/402/215450402-387397433-11450-3-xtra.jpg?cache=134066521521923509&imWidth=600",
+    "image": "./assets/product-200.png",
     "checkout": "https://pay.kaiross.com.br/Qx4HZ6McsvoA",
     "description": "Mini Árvore de Natal 20 cm – Compacta, charmosa e pronta para decorar A Mini Árvore de Natal de 20 cm é perfeita para levar o clima natalino a espaços pequenos com praticidade e estilo. Com folhagem verde em PVC e base estável, ela se adapta a mesas, aparadores, recepções, balcões de loja e estações de trabalho, criando um ponto de luz e aconchego sem ocupar espaço. O formato clássico de pinheiro facilita a aplicação de mini enfeites e microluzes, permitindo composições do minimalista ao tradicional em poucos minutos. Leve, resistente e reutilizável, é uma opção econômica para complementar a decoração principal ou montar um cantinho temático; POR QUE ESCOLHER ESSE PRODUTO? Tamanho versátil: 20 cm de altura para decorar mesas, nichos e vitrines sem atrapalhar a circulação; Montagem rápida: estrutura pronta para usar; basta abrir os galhos e, se desejar, adicionar mini enfeites; Visual clá",
     "specs": [
@@ -3999,7 +3999,7 @@
   },
   {
     "id": "194",
-    "name": "MASCULINO - Colete Corretor de Postura Ortopédico - Tamanho L (G)",
+    "name": "Colete Corretor de Postura Ortopédico - Tamanho L (G)",
     "brand": "Genérica",
     "price": 49.9,
     "installmentText": "12 parcelas de R$ 4,16 (valor aproximado; consulte as condições no checkout).",
@@ -4142,7 +4142,7 @@
     "installmentText": "12 parcelas de R$ 10,75 (valor aproximado; consulte as condições no checkout).",
     "category": "Calçados, Roupas e Bolsas > Acessórios de Moda",
     "group": "Calçados, Roupas e Bolsas",
-    "image": "https://cbu01.alicdn.com/img/ibank/O1CN01GTZN1N1wq1Grr6rZ8_!!2216409056358-0-cib.jpg",
+    "image": "./assets/product-212.jpg",
     "checkout": "https://pay.kaiross.com.br/kgvb5Rop5BiP",
     "description": "Óculos de leitura para presbiopia com estrutura giratória e dobrável, fácil de transportar no bolso. Conta com lentes com filtro de luz azul para uso diário em leitura e telas.",
     "specs": [
@@ -4160,7 +4160,7 @@
     "installmentText": "12 parcelas de R$ 8,32 (valor aproximado; consulte as condições no checkout).",
     "category": "Pet Shop > Cães e Gatos",
     "group": "Pet Shop",
-    "image": "https://cbu01.alicdn.com/img/ibank/O1CN01O7XmSM1TI0hRy8rV2_!!3328832358-0-cib.jpg",
+    "image": "./assets/product-213.jpg",
     "checkout": "https://pay.kaiross.com.br/MUyoaHkYgX4T",
     "description": "Coleira para pets compatível com AirTag, com capa de silicone, faixa refletiva e sino. Indicada para gatos e cães em passeios diários, com foco em localização e segurança.",
     "specs": [
@@ -4180,7 +4180,7 @@
     "installmentText": "12 parcelas de R$ 19,99 (valor aproximado; consulte as condições no checkout).",
     "category": "Beleza e Cuidado Pessoal > Artefatos para Cabelo",
     "group": "Beleza e Cuidado Pessoal",
-    "image": "https://cbu01.alicdn.com/img/ibank/O1CN018DYifL22yA1wdfnm4_!!2215618007188-0-cib.jpg",
+    "image": "./assets/product-214.jpg",
     "checkout": "https://pay.kaiross.com.br/ov9POScbOaUj",
     "description": "Escova modeladora sem fio com função de alisar e criar ondas leves, ideal para retoques rápidos em casa, no trabalho ou em viagem. Possui tecnologia de íons negativos e aquecimento rápido para facilitar o penteado diário.",
     "specs": [

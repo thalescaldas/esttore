@@ -4,15 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f46528" />
-    <meta name="description" content="Veja os detalhes e compre seu produto Esttore." />
+    <meta name="description" content="Veja os detalhes e compre seu produto Esttore" />
     <title>Produto | Esttore</title>
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=shortcuts-no-sweep-v43" />
   </head>
   <body class="product-page-body">
     <header class="site-header product-site-header">
       <a class="brand" href="./index.html" aria-label="Esttore, página inicial">
         <span class="brand-mark" aria-hidden="true"><img class="brand-logo" src="./assets/esttore-logo.jpg" alt="" /></span>
-        <span class="brand-word">esttore<span>.</span></span>
+        <span class="brand-word">esttore</span>
       </a>
       <span class="product-header-note">COMPRA INDIVIDUAL</span>
       <a class="product-page-back" href="./index.html#produtos">Voltar à loja</a>
@@ -26,9 +26,15 @@
         <a class="button button-dark" href="./index.html#produtos">Voltar ao catálogo</a>
       </section>
 
-      <article class="purchase-page" id="purchase-page" hidden>
+      <article class="purchase-product" id="purchase-page" hidden>
+        <div class="purchase-page">
         <div class="purchase-page-visual">
-          <span class="product-tag holiday-tag" id="purchase-tag">Natal Esttore</span>
+          <span class="product-tag holiday-tag" id="purchase-tag">
+            <svg class="product-tag-ornament product-tag-tree" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1 7 8h3L5 14h4l-6 7h18l-6-7h4l-5-6h3l-5-7Z" fill="currentColor"/><path d="M10 20h4v7h-4z" fill="#e6bd69"/><circle cx="8" cy="11" r="1" fill="#f7d98e"/><circle cx="16" cy="16" r="1" fill="#f7d98e"/></svg>
+            <span class="product-tag-star" aria-hidden="true">✦</span>
+            <span class="product-tag-label">Natal Esttore</span>
+            <svg class="product-tag-ornament product-tag-gift" viewBox="0 0 28 26" aria-hidden="true"><path d="M3 10h22v14H3zM1 7h26v5H1z" fill="currentColor"/><path d="M12 7h4v17h-4z" fill="#f7d98e"/><path d="M14 7C7 7 7 1 11 1c3 0 3 4 3 6Zm0 0c7 0 7-6 3-6-3 0-3 4-3 6Z" fill="none" stroke="#f7d98e" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
           <img id="purchase-image" alt="" />
         </div>
 
@@ -42,32 +48,79 @@
           </div>
           <div class="purchase-page-actions">
             <div class="stock-state" id="purchase-stock-state" role="status" hidden>
-              <span class="stock-state-icon" aria-hidden="true">✦</span>
               <span class="stock-state-copy"><strong>Muito vendido</strong><small>Temporariamente fora de estoque</small></span>
             </div>
-            <a class="button button-dark purchase-page-buy" id="purchase-buy" href="#" target="_blank" rel="noopener noreferrer">Comprar este produto</a>
+            <a class="button-action button-action-holiday purchase-page-buy" id="purchase-buy" href="#" target="_blank" rel="noopener noreferrer">
+              <span class="button-face"><span>Compre agora</span></span>
+            </a>
             <button class="product-favorite purchase-page-favorite" id="purchase-favorite" type="button" aria-label="Adicionar aos favoritos" aria-pressed="false">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 5.7a5.1 5.1 0 0 0-7.2 0L12 6.8l-1.1-1.1a5.1 5.1 0 0 0-7.2 7.2l1.1 1.1L12 21l7.2-7 1.1-1.1a5.1 5.1 0 0 0 0-7.2Z"></path></svg>
             </button>
           </div>
           <p class="checkout-note" id="purchase-checkout-note">A compra é concluída no checkout individual. Consulte frete, prazo e formas de pagamento por lá.</p>
-
-          <section class="purchase-page-section">
-            <h2>Sobre o produto</h2>
-            <p class="purchase-page-description" id="purchase-description"></p>
-          </section>
-          <section class="purchase-page-section purchase-specs-section" id="purchase-specs-section">
-            <h2>Informações do produto</h2>
-            <ul class="purchase-page-specs" id="purchase-specs"></ul>
-          </section>
         </div>
+        </div>
+
+        <section class="purchase-trust-panel" aria-label="Informações de compra">
+          <article class="purchase-trust-item">
+            <span class="purchase-trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 19 6v5c0 4.7-2.9 8-7 10-4.1-2-7-5.3-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span><strong>Compra individual</strong><small>Checkout deste produto pela Kaiross</small></span>
+          </article>
+          <article class="purchase-trust-item">
+            <span class="purchase-trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h11v11H3zM14 10h4l3 3v4h-7z"/><circle cx="7.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg></span>
+            <span><strong>Frete e prazo</strong><small>Consulte pelo CEP no checkout</small></span>
+          </article>
+          <article class="purchase-trust-item">
+            <span class="purchase-trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16l-3-2-4 2-4-2-3 2V4Z"/><path d="M8 9h8M8 13h6"/></svg></span>
+            <span><strong>Direito de arrependimento</strong><small>Até 7 dias do recebimento, conforme o CDC</small></span>
+          </article>
+          <article class="purchase-trust-item">
+            <span class="purchase-trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 19 6v5c0 4.7-2.9 8-7 10-4.1-2-7-5.3-7-10V6l7-3Z"/><path d="M12 7v5l3 2"/></svg></span>
+            <span><strong>Garantia legal</strong><small>30 dias para não duráveis · 90 dias para duráveis</small></span>
+          </article>
+          <p class="purchase-trust-help">Dúvidas? <a href="https://www.instagram.com/esttore_oficial/" target="_blank" rel="noopener noreferrer">Fale com a Esttore pelo Instagram</a>.</p>
+        </section>
+
+        <section class="purchase-payment-panel" aria-labelledby="purchase-payment-title">
+          <div class="purchase-payment-copy">
+            <h2 id="purchase-payment-title">Meios de pagamento</h2>
+            <p>Confira as opções, taxas e condições disponíveis para este produto no checkout.</p>
+          </div>
+          <div class="purchase-payment-methods" aria-label="Pix e cartão de crédito">
+            <span class="purchase-payment-badge payment-pix"><span class="pix-mark" aria-hidden="true">✣</span> Pix</span>
+            <span class="purchase-payment-badge payment-card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="M3 9h18M7 15h4"/></svg> Cartão</span>
+          </div>
+        </section>
+
+        <section class="purchase-content-panel purchase-page-section" aria-labelledby="purchase-description-title">
+          <h2 id="purchase-description-title">Descrição</h2>
+          <div class="purchase-page-description" id="purchase-description"></div>
+        </section>
+
+        <section class="purchase-content-panel purchase-page-section purchase-specs-section" id="purchase-specs-section" hidden>
+          <h2>Características do produto</h2>
+          <div class="purchase-specs-table-wrap">
+            <table class="purchase-specs-table">
+              <caption class="sr-only">Características e especificações do produto</caption>
+              <tbody id="purchase-specs"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="purchase-related-panel" id="purchase-related-section" hidden aria-labelledby="purchase-related-title">
+          <div class="purchase-related-heading">
+            <div><h2 id="purchase-related-title">Produtos relacionados</h2></div>
+            <p>Explore outras opções da loja</p>
+          </div>
+          <div class="purchase-related-grid" id="purchase-related-products"></div>
+        </section>
       </article>
     </main>
 
     <footer class="product-page-footer">
       <a class="brand brand-footer" href="./index.html" aria-label="Esttore, página inicial">
         <span class="brand-mark" aria-hidden="true"><img class="brand-logo" src="./assets/esttore-logo.jpg" alt="" /></span>
-        <span class="brand-word">esttore<span>.</span></span>
+        <span class="brand-word">esttore</span>
       </a>
       <span>Descobertas para todos os seus momentos.</span>
       <nav class="social-links product-social-links" aria-label="Redes sociais da Esttore">
@@ -85,9 +138,22 @@
         </a>
       </nav>
       <a href="./index.html#produtos">Continuar explorando</a>
+      <nav class="product-footer-utility" aria-label="Ajuda, políticas e rastreio">
+        <a class="footer-utility-link" href="https://app.kaiross.com.br/termos?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">
+          <span class="footer-utility-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V20H7zM14 3.5V8h4M10 12h5M10 15.5h5"/></svg></span><span>Termos e condições</span>
+        </a>
+        <a class="footer-utility-link" href="https://app.kaiross.com.br/privacidade?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">
+          <span class="footer-utility-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 7 2.7v5.1c0 4.5-2.9 7.8-7 10.2-4.1-2.4-7-5.7-7-10.2V5.7zM9 12l2 2 4-4"/></svg></span><span>Política de privacidade</span>
+        </a>
+        <a class="footer-utility-link" href="https://app.kaiross.com.br/rastreio?" target="_blank" rel="noopener noreferrer">
+          <span class="footer-utility-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7zM6.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm11 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg></span><span>Rastrear pedido</span>
+        </a>
+        <a class="footer-utility-link" href="mailto:suporte@kaiross.com.br">
+          <span class="footer-utility-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4.5 7l7.5 6 7.5-6"/></svg></span><span>Tire suas dúvidas</span>
+        </a>
+      </nav>
     </footer>
     <div class="toast" id="product-toast" role="status" aria-live="polite"></div>
     <script src="./product-page.js" defer></script>
   </body>
 </html>
-
