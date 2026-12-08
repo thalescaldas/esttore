@@ -425,22 +425,6 @@ function populateCategoryCounts() {
   });
 }
 
-function setupHeroProducts() {
-  const seasonal = products.filter((product) => product.group === "Sazonal");
-  if (!seasonal.length) return;
-  const primary = seasonal[0];
-  const secondary = seasonal[1] || seasonal[0];
-  const heroPrimaryImage = document.querySelector("#hero-primary-image");
-  heroPrimaryImage.src = safeHttps(primary.image);
-  heroPrimaryImage.alt = primary.name;
-  document.querySelector("#hero-primary-name").textContent = primary.name;
-
-  const heroSecondaryImage = document.querySelector("#hero-secondary-image");
-  heroSecondaryImage.src = safeHttps(secondary.image);
-  heroSecondaryImage.alt = secondary.name;
-
-}
-
 function toggleFavorite(id) {
   if (favorites.includes(id)) favorites = favorites.filter((favorite) => favorite !== id);
   else favorites.push(id);
@@ -620,7 +604,6 @@ async function loadCatalog() {
   saveFavorites();
   populateCategorySelect();
   populateCategoryCounts();
-  setupHeroProducts();
   document.querySelector("#product-total").textContent = String(products.length);
   document.querySelector("#product-total").setAttribute("aria-label", products.length + " produtos");
   renderProducts(true);

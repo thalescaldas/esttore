@@ -3335,3 +3335,32 @@ body:not(.product-page-body) .site-header .search-form {
   .category-section .category-tile .category-emoji,
   .category-section .category-tile-face::after { animation: none !important; transition: none !important; }
 }
+
+/* Keep complete offer photos visible in square and rectangular frames. */
+.hero-product img,
+.feature-image img,
+.product-image-wrap img,
+.purchase-page-visual img,
+.purchase-related-image-wrap img,
+.search-suggestion-thumb img {
+  object-fit: contain;
+}
+.hero-product-small,
+.hero-product-small img { border-radius: 18px; }
+.purchase-page-visual img { flex-basis: 0; }
+
+.purchase-product { grid-template-columns: minmax(0, 1fr); }
+.purchase-page-info { min-width: 0; overflow-wrap: anywhere; }
+.purchase-page-actions .purchase-page-buy { flex: 1 1 0; min-width: 0; }
+.purchase-page-actions .purchase-page-buy .button-face { min-width: 0; }
+
+@media (max-width: 760px) {
+  body:not(.product-page-body) .site-header {
+    position: relative;
+    background: #b93412 !important;
+  }
+  .site-header .search-form { min-width: 0; }
+}
+@media (max-width: 680px) {
+  .purchase-page { grid-template-columns: minmax(0, 1fr); }
+}
